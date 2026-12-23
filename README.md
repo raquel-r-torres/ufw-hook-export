@@ -1,0 +1,1 @@
+Pre-commit shell script that reads a ufw rule file path argument, deduplicates adjacent lines, and flags syntax errors via stderr and exit status.
