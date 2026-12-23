@@ -1,0 +1,9 @@
+# ufw-hook-export (raquel-r-torres) local ignores
+.env
+data/
+.DS_Store
+.env.*.local
+.direnv/
+.idea/
+coverage/
+*.bak
